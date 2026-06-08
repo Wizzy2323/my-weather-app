@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- You'll add HTML here -->
+     <h1>WEATHER FOR:</h1>
+    <div id="buttons-container">
+    <select id="select-city">
+        <option value="">Select City</option>
+        <option value="newyork">New York</option>
+        <option value="losangeles">Los Angeles</option>
+        <option value="chicago">Chicago</option>
+        <option value="paris">Paris</option>
+        <option value="tokyo">Tokyo</option>
+        <option value="london">London</option>
+    </select>
+    <button  id="get-weather-btn">Get Weather</button>
+    </div>
+    <div id="weather-container" class="hidden">
+    <p id="location">Location: </p>
+    <img id="weather-icon" src="" alt="Weather icon">
+    <p id="weather-main"></p>
+    <p id="main-temperature">Temperature: </p>
+    <p id="feels-like">Feels like: </p>
+    <p id="humidity">Humidity: </p>
+    <p id="wind">Wind speed: </p>
+    <p id="wind-gust">Wind gust: </p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

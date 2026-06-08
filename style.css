@@ -1,0 +1,58 @@
+/* Google Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+#weather-container {
+    background: rgba(255, 255, 255, 0.1); /* Even more transparent for better blur contrast */
+    backdrop-filter: blur(15px) saturate(150%); /* Added saturate for that "modern" pop */
+    -webkit-backdrop-filter: blur(15px) saturate(150%);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    padding: 30px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    margin-top: 20px;
+}
+h1{
+    font-weight: bold;
+    font-style: normal;
+    font-family: 'Times New Roman', Times, serif;
+}
+.hidden {
+    display: none !important;
+}
+
+select, button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    margin: 5px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #ffffff;
+    color: #764ba2;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05); 
+}
+#weather-icon {
+    width: 100px;
+    filter: drop-shadow(0 0 8px rgba(255,255,255,0.5));
+}
